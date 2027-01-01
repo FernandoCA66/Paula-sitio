@@ -1,0 +1,101 @@
+/* Ventana de reserva. Usa los colores del tema de la web, así que cambia con ellos. */
+.hero .rc-nota { text-align: left; font-size: 14px; margin: 12px 0 0; opacity: .85; }
+.btn-row.rc-segunda { align-items: center; gap: 8px 20px; }
+.rc-whatsapp { display: inline-block; padding: 8px 0; color: var(--color-accent); font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 4px; }
+.rc-abierta { overflow: hidden; }
+/* --cookies-alto: el aviso de cookies queda detrás de la ventana, así que aquí el botón de WhatsApp no tiene que subir */
+#reserva, .rc-enlinea { --rc-linea: color-mix(in srgb, var(--color-accent) 25%, white); }
+#reserva { --cookies-alto: 0px; border: 0; padding: 0; border-radius: 24px; width: min(960px, 94%); max-width: 100%; max-height: 92dvh; margin: auto; background: #fff; color: var(--color-text); overflow-y: auto; overscroll-behavior: contain; }
+#reserva::backdrop { background: #29221db0; }
+#reserva button, .rc-enlinea button { font-family: inherit; cursor: pointer; }
+#reserva button:disabled, .rc-enlinea button:disabled { cursor: default; }
+#reserva :focus-visible, .rc-enlinea :focus-visible { outline: 3px solid #453323; outline-offset: 2px; }
+.rc-cerrar { position: sticky; top: 0; z-index: 1; display: flex; justify-content: flex-end; padding: 8px 10px 0; background: #fff; }
+.rc-cerrar button { width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--color-bg); color: inherit; font-size: 28px; line-height: 1; }
+.rc-dentro { display: grid; grid-template-columns: .9fr 1.1fr; gap: 32px; align-items: center; padding: 0 36px 36px; }
+.rc-texto h2 { font-size: 36px; margin: 0 0 8px; }
+.rc-texto p { margin: 16px 0 0; text-align: left; }
+.rc-texto .rc-indicacion { font-size: 20px; font-weight: 600; }
+.rc-agenda { min-width: 0; background: #fff; border: 1px solid var(--rc-linea); border-radius: 20px; padding: 24px; box-shadow: 0 9px 35px #4937260c; font-size: 16px; }
+.rc-agenda p { margin: 0; text-align: center; }
+.rc-agenda .rc-sim { font-size: 14px; font-weight: 600; color: var(--color-accent); background: var(--color-bg); padding: 9px; border-radius: 9px; }
+.rc-mes { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; }
+.rc-mes strong { font-size: 19px; font-weight: 600; }
+.rc-mes button { width: 44px; height: 44px; border: 0; border-radius: 10px; background: none; color: var(--color-accent); font-size: 27px; }
+.rc-mes button:disabled { color: #bab4af; }
+.rc-dias { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.rc-dias span { text-align: center; font-size: 13px; padding-bottom: 7px; color: #655a51; }
+.rc-dias button { min-height: 42px; padding: 0; border: 0; border-radius: 10px; font-size: 16px; font-weight: 700; background: var(--color-bg); color: var(--color-accent); }
+.rc-dias button:disabled { background: none; color: #97918b; font-weight: 400; }
+.rc-agenda .rc-zona { font-size: 13px; margin-top: 10px; color: #655a51; }
+.rc-agenda .rc-elegido { margin-top: 10px; font-weight: 600; }
+.rc-horas { margin-top: 12px; }
+.rc-horas > span { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: #655a51; }
+.rc-horas > div { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.rc-horas button { min-height: 42px; padding: 6px; border: 1px solid var(--color-accent); border-radius: 10px; background: #fff; color: var(--color-accent); font-size: 15px; }
+.rc-dias button:enabled:hover, .rc-horas button:hover, .rc-mes button:enabled:hover { background: var(--color-surface); }
+:is(#reserva, .rc-enlinea) .rc-agenda [aria-pressed="true"] { background: var(--color-accent); color: #fff; box-shadow: inset 0 0 0 2px var(--color-accent), inset 0 0 0 3px #fff; }
+.rc-agenda .rc-confirmar { width: 100%; margin-top: 16px; min-height: 48px; justify-content: center; scroll-margin-bottom: 36px; }
+.rc-agenda .rc-confirmar:disabled { opacity: 1; background: #e2dcd5; border-color: #e2dcd5; color: #60564d; }
+.rc-hecha { padding: 26px 0; text-align: center; }
+.rc-hecha p { margin-top: 14px; }
+.rc-hecha .btn { margin-top: 22px; }
+.rc-agenda .rc-vacio { padding: 30px 0; }
+.rc-agenda .rc-aviso { margin-top: 10px; padding: 9px; border-radius: 9px; font-weight: 600; background: #fbeeea; color: #8a2d20; }
+.rc-form fieldset { border: 0; margin: 14px 0 0; padding: 0; min-width: 0; display: grid; gap: 12px; }
+.rc-cambiar { display: block; margin: 2px auto 0; min-height: 44px; padding: 0 12px; border: 0; background: none; color: var(--color-accent); font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.rc-campo { display: grid; gap: 5px; font-size: 14px; font-weight: 600; }
+.rc-campo input { width: 100%; box-sizing: border-box; min-height: 46px; padding: 8px 12px; border: 1px solid #8d8178; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-size: 16px; font-weight: 400; }
+.rc-casilla { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; padding: 3px 0; cursor: pointer; }
+.rc-casilla input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--color-accent); }
+.rc-form [aria-invalid="true"] { border-color: #a33a2c; outline: 1px solid #a33a2c; }
+.rc-agenda .rc-legal { margin-top: 12px; font-size: 13px; line-height: 1.5; text-align: left; color: #655a51; }
+.rc-error { margin-top: 10px; font-size: 15px; font-weight: 600; color: #a33a2c; }
+.rc-error:empty { display: none; }
+.rc-trampa { position: absolute; left: -9999px; }
+/* Página «Tu cita» */
+[data-cita] { padding-top: 48px; }
+.rc-cita { font-size: 18px; min-height: 180px; }
+.rc-cita p { margin: 16px 0 0; text-align: left; }
+.rc-cita .btn-row { margin-top: 24px; }
+.rc-cita .btn { font-family: inherit; cursor: pointer; min-height: 48px; }
+@media (max-width: 740px) {
+  #reserva { width: 98%; max-height: 97dvh; border-radius: 18px; }
+  /* Hueco al final para que el botón de WhatsApp no tape «Confirmar reserva» */
+  .rc-dentro { display: flex; flex-direction: column; align-items: stretch; gap: 14px; padding: 0 14px 96px; }
+  .rc-texto { padding: 0 5px; }
+  .rc-texto h2 { font-size: 29px; }
+  .rc-texto p { margin-top: 8px; font-size: 15px; }
+  .rc-agenda { padding: 12px; }
+  .rc-dias { gap: 3px; }
+  .rc-agenda .rc-confirmar { scroll-margin-bottom: 96px; }
+}
+:is(#reserva, .rc-enlinea) [tabindex="-1"]:focus-visible { outline: 0; }
+/* Calendario a la vista en la página. El texto va fijo arriba (no centrado) para que no se mueva cuando salen las horas y la
+   tarjeta crece: lo que hay debajo baja solo. */
+.rc-enlinea { display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
+.rc-enlinea .rc-texto { padding-top: 56px; }
+.rc-enlinea:not([data-elegido~="texto"]) .rc-texto p:not([data-texto]) { text-align: left; text-align-last: auto; }
+.rc-enlinea .rc-condiciones { font-weight: 600; font-size: 15px; color: var(--color-accent); }
+.rc-ayuda { margin-top: 24px; padding-top: 8px; border-top: 1px solid var(--rc-linea); }
+/* El formato de texto de la sección es para la columna de la izquierda: dentro de la tarjeta, como en la ventana */
+section.rc-enlinea .rc-agenda p { text-align: center; text-align-last: center; -webkit-hyphens: none; hyphens: none; }
+section.rc-enlinea .rc-agenda :is(.rc-legal, .rc-tarifa p) { text-align: left; text-align-last: auto; }
+.rc-enlinea .rc-agenda :is(button, input, [tabindex="-1"]) { scroll-margin-top: 100px; } /* el menú fijo no tapa el campo al que se va */
+.rc-agenda .rc-buscando { padding: 14px 0; }
+.rc-tarifa { margin-top: 14px; border-bottom: 1px solid var(--rc-linea); font-size: 15px; }
+.rc-tarifa summary { display: flex; justify-content: space-between; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; list-style: none; }
+.rc-tarifa summary::-webkit-details-marker { display: none; }
+.rc-tarifa summary::after { content: "+"; font-size: 20px; font-weight: 400; color: var(--color-accent); }
+.rc-tarifa[open] summary::after { content: "–"; }
+.rc-agenda .rc-tarifa p { text-align: left; padding-bottom: 12px; }
+@media (max-width: 740px) {
+  .rc-enlinea { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .rc-enlinea .rc-texto { padding: 0; }
+  /* En el móvil, como en la propuesta: texto, calendario y, al final, WhatsApp */
+  .rc-enlinea .rc-texto { display: contents; }
+  .rc-enlinea .rc-texto > * { order: 1; margin: 0; }
+  .rc-enlinea { gap: 14px; }
+  .rc-enlinea .rc-agenda { order: 2; margin-top: 6px; }
+  .rc-enlinea .rc-texto > .rc-ayuda { order: 3; margin-top: 10px; }
+}
